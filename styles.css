@@ -141,21 +141,8 @@ h2 { font-size: clamp(38px, 4.2vw, 54px); line-height: 1.14; }
 .team-section { background: #f0f2ed; }
 .team-heading { margin-bottom: 43px; }
 .team-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
-.doctor-card { position: relative; min-height: 222px; display: flex; align-items: flex-end; overflow: hidden; background: #e1e8dd; }
-.doctor-card-featured > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 38%; }
-.doctor-card-featured::after { position: absolute; inset: 0; background: linear-gradient(0deg, #142b29dc, #142b2900 70%); content: ""; }
-.doctor-details { position: relative; z-index: 1; padding: 22px 24px; }
-.doctor-card-featured .doctor-details { color: white; }
-.doctor-role { color: var(--teal); font-size: 8px; font-weight: 700; letter-spacing: .14em; }
-.doctor-card-featured .doctor-role { color: var(--lime); }
-.doctor-details h3 { margin: 6px 0 2px; font-family: var(--serif); font-size: 23px; font-weight: 500; }
-.doctor-details p { margin: 0; color: var(--muted); font-size: 10px; }
-.doctor-card-featured .doctor-details p { color: #e1e7df; }
-.doctor-card-mark { position: absolute; z-index: 2; top: 14px; right: 15px; width: 34px; height: 34px; }
-.doctor-card-second { background: #e6ecdf; }
-.doctor-placeholder { position: absolute; inset: 0 0 0 48%; display: grid; place-items: center; background: radial-gradient(circle at center, #f7f8ef, #dce6d6 70%); color: #9eafa2; font-family: var(--serif); font-size: 92px; }
-.placeholder-plus { position: absolute; top: 27%; right: 24%; color: var(--teal); font-family: var(--sans); font-size: 21px; }
-.doctor-card-second .doctor-details { max-width: 62%; padding-bottom: 25px; }
+.doctor-name-card { min-height: 132px; display: flex; align-items: center; padding: 28px; border: 1px solid #dbe2d9; background: #fbfcf9; }
+.doctor-name-card h3 { margin: 0; font-family: var(--serif); font-size: clamp(21px, 2.5vw, 30px); font-weight: 500; letter-spacing: -.03em; }
 
 .experience-section { overflow: hidden; background: var(--teal-dark); color: white; }
 .experience-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 95px; align-items: center; }
@@ -296,8 +283,8 @@ h2 { font-size: clamp(38px, 4.2vw, 54px); line-height: 1.14; }
   .equipment-card-wide img { height: 220px; }
   .equipment-card figcaption { min-height: 48px; gap: 8px; padding-inline: 10px; }
   .equipment-card figcaption strong { font-size: 9px; }
-  .team-grid { grid-template-columns: 1fr; }
-  .doctor-card { min-height: 235px; }
+  .team-grid { grid-template-columns: 1fr; gap: 10px; }
+  .doctor-name-card { min-height: 96px; padding: 22px; }
   .experience-section, .reviews-section { padding-block: 70px; }
   .experience-grid { gap: 39px; }
   .reviews-heading { align-items: flex-start; flex-direction: column; gap: 17px; margin-bottom: 28px; }

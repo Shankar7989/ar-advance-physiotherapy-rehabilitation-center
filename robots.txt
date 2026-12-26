@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shankar7989.github.io/ar-advance-physiotherapy-rehabilitation-center/sitemap.xml

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">AR Advance logo</title>
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#084c4a"/>
+  <path d="M13 44 22.5 20 32 44M17.5 33.5h10" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+  <path d="M36.5 44V20h8.7a7.2 7.2 0 0 1 0 14.4h-8.7m7.1 0L52 44" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+  <path d="M51 11v8m-4-4h8" fill="none" stroke="#d4e778" stroke-linecap="round" stroke-width="2.5"/>
+</svg>

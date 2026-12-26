@@ -14,7 +14,7 @@ Before publishing:
 
 1. Update the Google Maps iframe and directions link in `index.html` with the clinic's exact Google Maps pin.
 2. Confirm the clinic's public contact details, credentials, and treatment descriptions.
-3. Add only genuine patient feedback shared with the patients' permission. The site intentionally does not contain invented testimonials.
+3. To show patient reviews, add up to 40 genuine, permission-approved `{ name, text }` entries to `patientReviews` in `script.js`. The site intentionally does not contain invented testimonials.
 4. After deployment, submit the live site URL to Google Search Console. Search engines decide when and where a site appears; SEO cannot guarantee a ranking.
 
 ## Site files

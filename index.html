@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f5f6f2">
-    <meta name="description" content="Looking for physiotherapy in Anantapur? AR Advance offers physiotherapy, biomechanical movement assessment, exercise therapy and rehabilitation support.">
-    <meta name="keywords" content="physiotherapy Anantapur, physiotherapist Anantapur, sports physiotherapy, rehabilitation center Anantapur, biomechanical analysis, exercise therapy, orthopedic physiotherapy, neurological rehabilitation, cardiac rehabilitation, geriatric physiotherapy, posture assessment">
+    <meta name="description" content="Looking for physiotherapy in Anantapur? AR Advance offers physiotherapy, exercise guidance, biomechanical movement assessment and rehabilitation support.">
+    <meta name="keywords" content="physiotherapy Anantapur, physiotherapist Anantapur, sports physiotherapy, rehabilitation center Anantapur, physiotherapy exercises, spinal mobility exercises, biomechanical analysis, exercise therapy, orthopedic physiotherapy, neurological rehabilitation, cardiac rehabilitation, geriatric physiotherapy, posture assessment">
     <meta property="og:type" content="website">
     <meta property="og:title" content="AR Advance Physiotherapy & Rehabilitation Center | Anantapur">
     <meta property="og:description" content="Personalized physiotherapy and rehabilitation care in Anantapur, Andhra Pradesh. Take your next step with AR.">
@@ -74,6 +74,7 @@
           <a href="#care" data-i18n="navCare">Our care</a>
           <a href="#approach" data-i18n="navApproach">Our approach</a>
           <a href="#services" data-i18n="navServices">Services</a>
+          <a href="#exercises" data-i18n="navExercises">Exercises</a>
           <a href="#team" data-i18n="navTeam">Our team</a>
           <a href="#visit" data-i18n="navVisit">Find us</a>
           <label class="language-control">
@@ -217,6 +218,61 @@
             <article class="condition-card"><h3 data-i18n="conditionSportsTitle">Sports-related</h3><p data-i18n="conditionSportsText">Rehabilitation for activity-related sprains, strains and overuse concerns, with a gradual return-to-sport plan.</p></article>
           </div>
           <p class="conditions-note" data-i18n="conditionsNote">These examples are not diagnoses or a promise of treatment. Suitability depends on assessment and, where needed, your doctor’s advice. For urgent symptoms, seek emergency medical care.</p>
+        </div>
+      </section>
+
+      <section class="exercise-section section-pad" id="exercises" aria-labelledby="exercises-title">
+        <div class="container">
+          <div class="services-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="exerciseEyebrow">MOVEMENT & RECOVERY</span></p>
+              <h2 id="exercises-title"><span data-i18n="exerciseHeadlineFirst">Explore our</span><br><em data-i18n="exerciseHeadlineSecond">exercise library.</em></h2>
+            </div>
+            <p class="section-intro" data-i18n="exerciseIntro">Browse gentle mobility, stretching and strengthening ideas for the spine and major body regions. Choose exercises with guidance from your physiotherapist.</p>
+          </div>
+          <div class="exercise-safety">
+            <strong data-i18n="exerciseSafetyTitle">Please read before exercising</strong>
+            <p data-i18n="exerciseSafetyText">This general education library is not a diagnosis or personal treatment plan. Ask your physiotherapist which movements are right for you, especially after surgery, injury, during pregnancy, or with a long-term condition. Move gently and stop if pain, dizziness, numbness, weakness or shortness of breath worsens; seek medical advice for concerning symptoms.</p>
+          </div>
+          <div class="exercise-filters" aria-label="Filter exercises">
+            <label>
+              <span data-i18n="exerciseSearchLabel">Search by exercise or body area</span>
+              <input type="search" id="exercise-search" autocomplete="off">
+            </label>
+            <label>
+              <span data-i18n="exerciseRegionLabel">Body area</span>
+              <select id="exercise-region">
+                <option value="all" data-i18n="exerciseAllRegions">All regions</option>
+                <option value="neck" data-i18n="exerciseRegionNeck">Neck</option>
+                <option value="jaw" data-i18n="exerciseRegionJaw">Jaw (TMJ)</option>
+                <option value="shoulder" data-i18n="exerciseRegionShoulder">Shoulder</option>
+                <option value="elbow" data-i18n="exerciseRegionElbow">Elbow, wrist & hand</option>
+                <option value="spine" data-i18n="exerciseRegionSpine">Spine</option>
+                <option value="hip" data-i18n="exerciseRegionHip">Hip</option>
+                <option value="knee" data-i18n="exerciseRegionKnee">Knee</option>
+                <option value="ankle" data-i18n="exerciseRegionAnkle">Ankle & foot</option>
+                <option value="whole-body" data-i18n="exerciseRegionWholeBody">Whole body & balance</option>
+                <option value="breathing" data-i18n="exerciseRegionBreathing">Breathing</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="exerciseTypeLabel">Exercise type</span>
+              <select id="exercise-type">
+                <option value="all" data-i18n="exerciseAllTypes">All types</option>
+                <option value="mobility" data-i18n="exerciseTypeMobility">Mobility</option>
+                <option value="stretching" data-i18n="exerciseTypeStretching">Stretching</option>
+                <option value="strengthening" data-i18n="exerciseTypeStrengthening">Strengthening</option>
+                <option value="balance" data-i18n="exerciseTypeBalance">Balance</option>
+                <option value="breathing" data-i18n="exerciseTypeBreathing">Breathing</option>
+              </select>
+            </label>
+            <button class="exercise-reset" type="button" id="exercise-reset" data-i18n="exerciseReset">Clear filters</button>
+          </div>
+          <p class="exercise-language-note" data-i18n="exerciseLanguageNote">Exercise names and directions are in English. Ask your physiotherapist if you would like a demonstration in Telugu or Hindi.</p>
+          <p class="exercise-results" id="exercise-results" aria-live="polite"></p>
+          <div class="exercise-grid" id="exercise-grid"></div>
+          <p class="exercise-no-results" id="exercise-no-results" hidden data-i18n="exerciseNoResults">No exercises match these filters. Try another body area or search term.</p>
+          <p class="exercise-video-note" data-i18n="exerciseVideoNote">Video buttons open YouTube search results for that movement; these are not clinic-verified videos. Follow your physiotherapist's advice over general online demonstrations.</p>
         </div>
       </section>
 
@@ -398,7 +454,7 @@
           </a>
           <p data-i18n="footerDescription">Thoughtful physiotherapy and rehabilitation care in Anantapur, Andhra Pradesh.</p>
         </div>
-        <div class="footer-column"><span data-i18n="footerExplore">EXPLORE</span><a href="#care" data-i18n="navCare">Our care</a><a href="#approach" data-i18n="navApproach">Our approach</a><a href="#team" data-i18n="navTeam">Our team</a></div>
+        <div class="footer-column"><span data-i18n="footerExplore">EXPLORE</span><a href="#care" data-i18n="navCare">Our care</a><a href="#approach" data-i18n="navApproach">Our approach</a><a href="#exercises" data-i18n="navExercises">Exercises</a><a href="#team" data-i18n="navTeam">Our team</a></div>
         <div class="footer-column"><span data-i18n="footerContact">GET IN TOUCH</span><a href="tel:+917989691596">79896 91596</a><a href="tel:+917780725032">77807 25032</a><a href="mailto:murariravi111@gmail.com" data-i18n="footerEmail">Email the clinic</a></div>
         <div class="footer-column"><span data-i18n="footerFollow">FOLLOW ALONG</span><a href="https://youtube.com/@dr.m.ravishankar" target="_blank" rel="noopener noreferrer">YouTube ↗</a><a href="https://www.instagram.com/dr.m.ravishankar/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="#visit">Anantapur, Andhra Pradesh</a></div>
       </div>

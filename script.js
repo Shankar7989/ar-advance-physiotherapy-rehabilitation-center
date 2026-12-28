@@ -28,6 +28,7 @@ const translations = {
     navCare: "మా సేవలు",
     navApproach: "మా విధానం",
     navServices: "చికిత్సలు",
+    navExercises: "వ్యాయామాలు",
     navTeam: "మా బృందం",
     navVisit: "చిరునామా",
     navBook: "అపాయింట్‌మెంట్ బుక్ చేయండి",
@@ -80,6 +81,38 @@ const translations = {
     conditionSportsTitle: "క్రీడలకు సంబంధించిన సమస్యలు",
     conditionSportsText: "క్రీడా బెణుకులు, కండరాల లాగుడు మరియు అధిక వినియోగ గాయాలకు పునరావాసం; దశలవారీగా క్రీడలకు తిరిగి చేరే ప్రణాళిక.",
     conditionsNote: "ఇవి ఉదాహరణలు మాత్రమే; వైద్య నిర్ధారణ లేదా చికిత్స హామీ కాదు. తగిన సేవలు అంచనా మరియు అవసరమైనప్పుడు వైద్యుడి సలహాపై ఆధారపడి ఉంటాయి. అత్యవసర లక్షణాలుంటే అత్యవసర వైద్య సహాయం పొందండి.",
+    exerciseEyebrow: "కదలిక మరియు పునరావాసం",
+    exerciseHeadlineFirst: "మా",
+    exerciseHeadlineSecond: "వ్యాయామాల జాబితా.",
+    exerciseIntro: "వెన్నెముక మరియు ప్రధాన శరీర భాగాల కోసం కదలిక, స్ట్రెచింగ్ మరియు బలపరిచే వ్యాయామాలను చూడండి. మీ ఫిజియోథెరపిస్ట్ సూచనతో వ్యాయామాలను ఎంచుకోండి.",
+    exerciseSafetyTitle: "వ్యాయామానికి ముందు చదవండి",
+    exerciseSafetyText: "ఈ సాధారణ సమాచారం వ్యక్తిగత చికిత్సా ప్రణాళిక కాదు. ముఖ్యంగా శస్త్రచికిత్స, గాయం, గర్భధారణ లేదా దీర్ఘకాలిక ఆరోగ్య సమస్య ఉన్నప్పుడు, ఏ కదలికలు మీకు సరిపోతాయో ఫిజియోథెరపిస్ట్‌ను అడగండి. నొప్పి, తల తిరగడం, తిమ్మిరి, బలహీనత లేదా శ్వాస ఇబ్బంది పెరిగితే ఆపి వైద్య సలహా పొందండి.",
+    exerciseSearchLabel: "వ్యాయామం లేదా శరీర భాగం ద్వారా వెతకండి",
+    exerciseRegionLabel: "శరీర భాగం",
+    exerciseAllRegions: "అన్ని భాగాలు",
+    exerciseRegionNeck: "మెడ",
+    exerciseRegionJaw: "దవడ (TMJ)",
+    exerciseRegionShoulder: "భుజం",
+    exerciseRegionElbow: "మోచేయి, మణికట్టు మరియు చేయి",
+    exerciseRegionSpine: "వెన్నెముక",
+    exerciseRegionHip: "తుంటి",
+    exerciseRegionKnee: "మోకాలు",
+    exerciseRegionAnkle: "చీలమండ మరియు పాదం",
+    exerciseRegionWholeBody: "మొత్తం శరీరం మరియు సమతుల్యత",
+    exerciseRegionBreathing: "శ్వాస",
+    exerciseTypeLabel: "వ్యాయామ రకం",
+    exerciseAllTypes: "అన్ని రకాలు",
+    exerciseTypeMobility: "కదలిక",
+    exerciseTypeStretching: "స్ట్రెచింగ్",
+    exerciseTypeStrengthening: "బలపరచడం",
+    exerciseTypeBalance: "సమతుల్యత",
+    exerciseTypeBreathing: "శ్వాస",
+    exerciseReset: "ఫిల్టర్లను తొలగించండి",
+    exerciseCount: "{count} వ్యాయామాలు చూపిస్తున్నాం",
+    exerciseNoResults: "ఈ ఫిల్టర్లకు సరిపడే వ్యాయామాలు లేవు. మరో శరీర భాగం లేదా పదంతో వెతకండి.",
+    exerciseLanguageNote: "వ్యాయామాల పేర్లు, సూచనలు ఇంగ్లీష్‌లో ఉన్నాయి. తెలుగులో ప్రదర్శన కావాలంటే మీ ఫిజియోథెరపిస్ట్‌ను అడగండి.",
+    exerciseVideoNote: "వీడియో బటన్లు ఆ కదలికకు సంబంధించిన YouTube శోధన ఫలితాలను తెరుస్తాయి; ఇవి క్లినిక్ ధృవీకరించిన వీడియోలు కావు. సాధారణ ఆన్‌లైన్ వీడియోల కంటే మీ ఫిజియోథెరపిస్ట్ సూచనలకు ప్రాధాన్యత ఇవ్వండి.",
+    exerciseWatch: "YouTube వీడియోలను చూడండి",
     approachEyebrow: "ముందుకు వెళ్లే స్పష్టమైన మార్గం",
     approachHeadlineFirst: "మంచి సంరక్షణ",
     approachHeadlineSecond: "ప్రారంభమయ్యేది ",
@@ -161,6 +194,7 @@ const translations = {
     navCare: "हमारी सेवाएँ",
     navApproach: "हमारा तरीका",
     navServices: "उपचार",
+    navExercises: "व्यायाम",
     navTeam: "हमारी टीम",
     navVisit: "पता",
     navBook: "अपॉइंटमेंट बुक करें",
@@ -213,6 +247,38 @@ const translations = {
     conditionSportsTitle: "खेल से जुड़ी समस्याएँ",
     conditionSportsText: "खेल के दौरान मोच, खिंचाव और अधिक उपयोग से हुई चोटों का पुनर्वास तथा धीरे-धीरे खेल में वापसी की योजना।",
     conditionsNote: "ये केवल उदाहरण हैं, निदान या उपचार की गारंटी नहीं। उपयुक्तता आकलन और ज़रूरत पड़ने पर डॉक्टर की सलाह पर निर्भर है। आपात लक्षणों में तुरंत चिकित्सा सहायता लें।",
+    exerciseEyebrow: "गतिशीलता और पुनर्वास",
+    exerciseHeadlineFirst: "हमारी",
+    exerciseHeadlineSecond: "व्यायाम लाइब्रेरी।",
+    exerciseIntro: "रीढ़ और शरीर के प्रमुख हिस्सों के लिए गतिशीलता, स्ट्रेचिंग और मज़बूती वाले व्यायाम देखें। अपने फिजियोथेरेपिस्ट की सलाह से व्यायाम चुनें।",
+    exerciseSafetyTitle: "व्यायाम से पहले पढ़ें",
+    exerciseSafetyText: "यह सामान्य जानकारी है, व्यक्तिगत उपचार योजना नहीं। खासकर सर्जरी, चोट, गर्भावस्था या पुरानी बीमारी होने पर पूछें कि कौन-सी गतिविधियाँ आपके लिए सही हैं। दर्द, चक्कर, सुन्नपन, कमज़ोरी या साँस फूलना बढ़े तो रुकें और चिकित्सकीय सलाह लें।",
+    exerciseSearchLabel: "व्यायाम या शरीर के हिस्से से खोजें",
+    exerciseRegionLabel: "शरीर का हिस्सा",
+    exerciseAllRegions: "सभी हिस्से",
+    exerciseRegionNeck: "गर्दन",
+    exerciseRegionJaw: "जबड़ा (TMJ)",
+    exerciseRegionShoulder: "कंधा",
+    exerciseRegionElbow: "कोहनी, कलाई और हाथ",
+    exerciseRegionSpine: "रीढ़",
+    exerciseRegionHip: "कूल्हा",
+    exerciseRegionKnee: "घुटना",
+    exerciseRegionAnkle: "टखना और पैर",
+    exerciseRegionWholeBody: "पूरा शरीर और संतुलन",
+    exerciseRegionBreathing: "साँस",
+    exerciseTypeLabel: "व्यायाम का प्रकार",
+    exerciseAllTypes: "सभी प्रकार",
+    exerciseTypeMobility: "गतिशीलता",
+    exerciseTypeStretching: "स्ट्रेचिंग",
+    exerciseTypeStrengthening: "मज़बूती",
+    exerciseTypeBalance: "संतुलन",
+    exerciseTypeBreathing: "साँस",
+    exerciseReset: "फ़िल्टर साफ़ करें",
+    exerciseCount: "{count} व्यायाम दिखाए जा रहे हैं",
+    exerciseNoResults: "इन फ़िल्टर से कोई व्यायाम नहीं मिला। शरीर का दूसरा हिस्सा या शब्द खोजें।",
+    exerciseLanguageNote: "व्यायाम के नाम और निर्देश अंग्रेज़ी में हैं। हिंदी में प्रदर्शन के लिए अपने फिजियोथेरेपिस्ट से पूछें।",
+    exerciseVideoNote: "वीडियो बटन उस गतिविधि के YouTube खोज परिणाम खोलते हैं; ये क्लिनिक द्वारा सत्यापित वीडियो नहीं हैं। सामान्य ऑनलाइन वीडियो के बजाय अपने फिजियोथेरेपिस्ट की सलाह मानें।",
+    exerciseWatch: "YouTube वीडियो देखें",
     approachEyebrow: "आगे बढ़ने का स्पष्ट तरीका",
     approachHeadlineFirst: "अच्छी देखभाल",
     approachHeadlineSecond: "शुरू होती है ",
@@ -307,7 +373,126 @@ if (languageSelect) {
       const key = element.dataset.i18n;
       element.textContent = selectedTranslations?.[key] ?? element.dataset.englishText;
     });
+    renderExercises();
   });
+}
+
+const exercises = [
+  { name: "Chin tuck", region: "neck", type: "mobility", description: "Gently draw your chin straight back while keeping your eyes level; avoid tipping your head down." },
+  { name: "Neck rotation", region: "neck", type: "mobility", description: "Turn your head slowly to one side and back to centre, staying within a comfortable range." },
+  { name: "Upper trapezius stretch", region: "neck", type: "stretching", description: "Sit tall, gently tilt one ear toward the same-side shoulder, and keep the opposite shoulder relaxed." },
+  { name: "Neck isometric", region: "neck", type: "strengthening", description: "Press your palm gently against your forehead or the side of your head without allowing your head to move." },
+  { name: "Relaxed jaw position", region: "jaw", type: "mobility", description: "Rest your tongue gently on the roof of your mouth and let your teeth stay apart; use this only if comfortable." },
+  { name: "Gentle jaw opening", region: "jaw", type: "mobility", description: "Slowly open and close your mouth in a comfortable range without forcing or provoking pain or clicking." },
+  { name: "Controlled jaw side glide", region: "jaw", type: "mobility", description: "Move your lower jaw a small distance side to side only if advised and comfortable; stop if symptoms increase." },
+  { name: "Shoulder pendulum", region: "shoulder", type: "mobility", description: "Lean forward with support and let the relaxed arm hang; make small, easy circles." },
+  { name: "Wall shoulder slide", region: "shoulder", type: "mobility", description: "Face a wall and slide your hands upward only as far as feels comfortable, then lower slowly." },
+  { name: "Doorway chest stretch", region: "shoulder", type: "stretching", description: "Place your forearm on a doorway and take a small step forward until you feel a gentle chest stretch." },
+  { name: "Resistance-band row", region: "shoulder", type: "strengthening", description: "With a light band anchored securely, draw your elbows back while keeping your shoulders relaxed." },
+  { name: "Shoulder external rotation", region: "shoulder", type: "strengthening", description: "Keep your elbow near your side and rotate your forearm outward against light band resistance." },
+  { name: "Elbow bend and straighten", region: "elbow", type: "mobility", description: "Slowly bend and straighten your elbow through a comfortable range without forcing the end position." },
+  { name: "Forearm rotation", region: "elbow", type: "mobility", description: "With your elbow comfortably bent, turn your palm upward and downward in a controlled way." },
+  { name: "Wrist extensor stretch", region: "elbow", type: "stretching", description: "Gently guide the wrist downward with the other hand until you feel a mild stretch on the forearm." },
+  { name: "Wrist curl", region: "elbow", type: "strengthening", description: "Rest your forearm on a surface and lift and lower the hand slowly; begin without added weight." },
+  { name: "Finger tendon glides", region: "elbow", type: "mobility", description: "Move slowly between a straight hand, hook fist and comfortable full fist; do not force stiff fingers." },
+  { name: "Soft grip squeeze", region: "elbow", type: "strengthening", description: "Gently squeeze a soft ball or rolled towel, then fully relax your hand." },
+  { name: "Cat-cow spinal movement", region: "spine", type: "mobility", description: "On hands and knees, gently round and then relax your back, moving smoothly with your breath." },
+  { name: "Open-book thoracic rotation", region: "spine", type: "mobility", description: "Lie on your side with knees comfortably bent and slowly open your top arm to rotate your upper back." },
+  { name: "Seated thoracic extension", region: "spine", type: "mobility", description: "Sit tall with hands across your chest and gently extend your upper back over a supportive chair back." },
+  { name: "Supine pelvic tilt", region: "spine", type: "mobility", description: "Lie on your back with knees bent and gently rock your pelvis to flatten and release your lower back." },
+  { name: "Comfortable trunk rotation", region: "spine", type: "mobility", description: "Lie with knees bent and let them move a small distance side to side while keeping the movement easy." },
+  { name: "Bird dog", region: "spine", type: "strengthening", description: "From hands and knees, reach one arm or slide one leg back while keeping your trunk steady." },
+  { name: "Glute bridge", region: "spine", type: "strengthening", description: "Lie with knees bent and gently lift your hips, keeping your ribs relaxed and avoiding a painful arch." },
+  { name: "Standing hip-flexor stretch", region: "hip", type: "stretching", description: "Use support, step one foot back and gently shift forward until you feel a stretch at the front of that hip." },
+  { name: "Clamshell", region: "hip", type: "strengthening", description: "Lie on your side with knees bent and feet together; lift the top knee without rolling your pelvis back." },
+  { name: "Standing hip abduction", region: "hip", type: "strengthening", description: "Hold a stable support and move one straight leg slightly out to the side without leaning your trunk." },
+  { name: "Supported sit-to-stand", region: "hip", type: "strengthening", description: "From a stable chair, lean forward and stand up at a comfortable pace; use your hands for support if needed." },
+  { name: "Seated knee bend (heel slide)", region: "knee", type: "mobility", description: "Slide your heel toward you while seated or lying down, then gently straighten the knee again." },
+  { name: "Quadriceps set", region: "knee", type: "strengthening", description: "With your leg supported straight, gently tighten the front thigh and relax without holding your breath." },
+  { name: "Straight-leg raise", region: "knee", type: "strengthening", description: "Lie on your back, tighten the thigh, and lift a straight leg a short distance only if comfortable." },
+  { name: "Hamstring stretch", region: "knee", type: "stretching", description: "With support, place one heel forward and hinge slightly at the hips until the back of the thigh feels gently stretched." },
+  { name: "Ankle pumps", region: "ankle", type: "mobility", description: "Point your foot away and then draw your toes toward you in a relaxed, controlled motion." },
+  { name: "Calf stretch at wall", region: "ankle", type: "stretching", description: "With hands on a wall, step one foot back and keep its heel down as you lean forward gently." },
+  { name: "Supported heel raise", region: "ankle", type: "strengthening", description: "Hold a stable support and rise onto your toes, then lower slowly while keeping your balance." },
+  { name: "Resisted ankle dorsiflexion", region: "ankle", type: "strengthening", description: "With a light band secured safely, draw your foot toward you against gentle resistance." },
+  { name: "Toe curls with towel", region: "ankle", type: "strengthening", description: "While seated, gently gather a towel toward you with your toes without cramping or straining." },
+  { name: "Tandem stance balance", region: "whole-body", type: "balance", description: "Stand near a stable counter with one foot partly in front of the other; use support as needed." },
+  { name: "Supported single-leg balance", region: "whole-body", type: "balance", description: "Stand beside a stable support and briefly shift your weight onto one leg, keeping your hand close to support." },
+  { name: "Diaphragmatic breathing", region: "breathing", type: "breathing", description: "Sit or lie comfortably and breathe gently through your nose, allowing your lower ribs or abdomen to expand." },
+  { name: "Pursed-lip breathing", region: "breathing", type: "breathing", description: "Breathe in gently through your nose and breathe out slowly through softly pursed lips; do not force the breath." }
+];
+
+const exerciseGrid = document.querySelector("#exercise-grid");
+const exerciseSearch = document.querySelector("#exercise-search");
+const exerciseRegion = document.querySelector("#exercise-region");
+const exerciseType = document.querySelector("#exercise-type");
+const exerciseResults = document.querySelector("#exercise-results");
+const exerciseNoResults = document.querySelector("#exercise-no-results");
+const exerciseReset = document.querySelector("#exercise-reset");
+
+function renderExercises() {
+  if (!exerciseGrid || !exerciseSearch || !exerciseRegion || !exerciseType || !exerciseResults || !exerciseNoResults) {
+    return;
+  }
+
+  const searchTerm = exerciseSearch.value.trim().toLowerCase();
+  const visibleExercises = exercises.filter((exercise) => {
+    const matchesRegion = exerciseRegion.value === "all" || exercise.region === exerciseRegion.value;
+    const matchesType = exerciseType.value === "all" || exercise.type === exerciseType.value;
+    const matchesSearch = `${exercise.name} ${exercise.region} ${exercise.type} ${exercise.description}`.toLowerCase().includes(searchTerm);
+    return matchesRegion && matchesType && matchesSearch;
+  });
+  const language = languageSelect?.value ?? "en";
+  const selectedTranslations = translations[language];
+  const countTemplate = selectedTranslations?.exerciseCount ?? "Showing {count} exercises";
+  exerciseResults.textContent = countTemplate.replace("{count}", String(visibleExercises.length));
+  exerciseGrid.replaceChildren();
+
+  visibleExercises.forEach((exercise) => {
+    const card = document.createElement("article");
+    card.className = "exercise-card";
+
+    const meta = document.createElement("div");
+    meta.className = "exercise-card-meta";
+    [exercise.region, exercise.type].forEach((value, index) => {
+      const label = document.createElement("span");
+      const select = index === 0 ? exerciseRegion : exerciseType;
+      const option = Array.from(select.options).find((candidate) => candidate.value === value);
+      label.textContent = option?.textContent ?? value;
+      meta.append(label);
+    });
+
+    const title = document.createElement("h3");
+    title.textContent = exercise.name;
+    const description = document.createElement("p");
+    description.textContent = exercise.description;
+    const videoLink = document.createElement("a");
+    videoLink.className = "exercise-video-link";
+    videoLink.href = `https://www.youtube.com/results?${new URLSearchParams({ search_query: `${exercise.name} physiotherapy exercise` })}`;
+    videoLink.target = "_blank";
+    videoLink.rel = "noopener noreferrer";
+    videoLink.textContent = selectedTranslations?.exerciseWatch ?? "Find videos on YouTube";
+
+    card.append(meta, title, description, videoLink);
+    exerciseGrid.append(card);
+  });
+
+  exerciseNoResults.hidden = visibleExercises.length > 0;
+}
+
+if (exerciseGrid && exerciseSearch && exerciseRegion && exerciseType && exerciseResults && exerciseNoResults) {
+  [exerciseSearch, exerciseRegion, exerciseType].forEach((control) => {
+    control.addEventListener("input", renderExercises);
+    control.addEventListener("change", renderExercises);
+  });
+  exerciseReset?.addEventListener("click", () => {
+    exerciseSearch.value = "";
+    exerciseRegion.value = "all";
+    exerciseType.value = "all";
+    renderExercises();
+    exerciseSearch.focus();
+  });
+  renderExercises();
 }
 
 const patientReviews = [];
